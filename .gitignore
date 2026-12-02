@@ -9,3 +9,23 @@ ABRIR_DASHBOARD.bat
 
 node_modules/
 .netlify/
+
+
+# Carpetas temporales de extractores
+corte_completo_*/
+revision_completo_*/
+revision2_completo_*/
+sanforizado_completo_*/
+csv_desde_pdfs/
+calidad_csv/
+
+# Archivos de backup y temporales
+*.docx
+~$*.docx
+*.pyc
+__pycache__/
+backup_extractores/
+
+# Logs
+*.log
+notas_ejecucion_bash.txt
