@@ -1,0 +1,4 @@
+# config.py
+FECHA_INICIO = "20261001"
+FECHA_FIN = "20261021"
+BASE_DIR = r"E:\APLICACIONES-2026\Extractor-Global\HFC\data"
