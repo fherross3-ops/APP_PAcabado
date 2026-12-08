@@ -1,5 +1,6 @@
 clave,valor,unidad,descripcion,actualizado
-inventario_por_sanforizar,0,m,Inventario actual de tela pendiente por sanforizar (entrada a la cadena),2026-11-19
+inventario_por_sanforizar,0,m,Inventario actual de tela pendiente por sanforizar (entrada a la cadena),
 contexto_fecha,,,Fecha del contexto de producción actual,
 contexto_componente,,,Componente en proceso (trama / urdimbre),
 contexto_estilo,,,Estilo actualmente en proceso,
+objetivo_2026_12,493379,m,Objetivo de metros para Diciembre 2026,2026-12-08
