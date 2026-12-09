@@ -193,6 +193,699 @@ corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
 corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
 corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
 corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_1,0105-28502 - OXIGENO
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_3,1er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_4,2do Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_5,3er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_6,Total
+corte,produccion,20261201,produccion_20261201.pdf,1,1,1,col_7,% Total
+corte,produccion,20261201,produccion_20261201.pdf,1,1,2,col_1,1ra
+corte,produccion,20261201,produccion_20261201.pdf,1,1,2,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,2,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,3,col_1,GTM
+corte,produccion,20261201,produccion_20261201.pdf,1,1,3,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,3,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,4,col_1,2da
+corte,produccion,20261201,produccion_20261201.pdf,1,1,4,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,4,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,5,col_1,6ta
+corte,produccion,20261201,produccion_20261201.pdf,1,1,5,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,5,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,6,col_2,Totales
+corte,produccion,20261201,produccion_20261201.pdf,1,1,6,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,6,col_4,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,6,col_5,0
+corte,produccion,20261201,produccion_20261201.pdf,1,1,6,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_1,0115-42405 - FASHION OSCURO
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_3,1er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_4,2do Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_5,3er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_6,Total
+corte,produccion,20261201,produccion_20261201.pdf,1,2,1,col_7,% Total
+corte,produccion,20261201,produccion_20261201.pdf,1,2,2,col_1,1ra
+corte,produccion,20261201,produccion_20261201.pdf,1,2,2,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,2,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,3,col_1,GTM
+corte,produccion,20261201,produccion_20261201.pdf,1,2,3,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,3,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,4,col_1,2da
+corte,produccion,20261201,produccion_20261201.pdf,1,2,4,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,4,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,5,col_1,6ta
+corte,produccion,20261201,produccion_20261201.pdf,1,2,5,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,5,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,6,col_2,Totales
+corte,produccion,20261201,produccion_20261201.pdf,1,2,6,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,6,col_4,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,6,col_5,0
+corte,produccion,20261201,produccion_20261201.pdf,1,2,6,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_1,0105-43769 - OXIGENO APT
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_3,1er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_4,2do Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_5,3er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_6,Total
+corte,produccion,20261201,produccion_20261201.pdf,1,3,1,col_7,% Total
+corte,produccion,20261201,produccion_20261201.pdf,1,3,2,col_1,1ra
+corte,produccion,20261201,produccion_20261201.pdf,1,3,2,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,2,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,3,col_1,GTM
+corte,produccion,20261201,produccion_20261201.pdf,1,3,3,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,3,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,4,col_1,2da
+corte,produccion,20261201,produccion_20261201.pdf,1,3,4,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,4,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,5,col_1,6ta
+corte,produccion,20261201,produccion_20261201.pdf,1,3,5,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,5,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,6,col_2,Totales
+corte,produccion,20261201,produccion_20261201.pdf,1,3,6,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,6,col_4,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,6,col_5,0
+corte,produccion,20261201,produccion_20261201.pdf,1,3,6,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_1,0115-43811 - VICTORIA NATURAL BLACK
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_3,1er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_4,2do Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_5,3er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_6,Total
+corte,produccion,20261201,produccion_20261201.pdf,1,4,1,col_7,% Total
+corte,produccion,20261201,produccion_20261201.pdf,1,4,2,col_1,1ra
+corte,produccion,20261201,produccion_20261201.pdf,1,4,2,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,2,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,3,col_1,GTM
+corte,produccion,20261201,produccion_20261201.pdf,1,4,3,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,3,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,4,col_1,2da
+corte,produccion,20261201,produccion_20261201.pdf,1,4,4,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,4,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,5,col_1,6ta
+corte,produccion,20261201,produccion_20261201.pdf,1,4,5,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,5,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,6,col_2,Totales
+corte,produccion,20261201,produccion_20261201.pdf,1,4,6,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,6,col_4,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,6,col_5,0
+corte,produccion,20261201,produccion_20261201.pdf,1,4,6,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_1,0105-43836 - BD-11 OPTIC WHITE
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_3,1er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_4,2do Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_5,3er Turno
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_6,Total
+corte,produccion,20261201,produccion_20261201.pdf,1,5,1,col_7,% Total
+corte,produccion,20261201,produccion_20261201.pdf,1,5,2,col_1,1ra
+corte,produccion,20261201,produccion_20261201.pdf,1,5,2,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,2,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,3,col_1,GTM
+corte,produccion,20261201,produccion_20261201.pdf,1,5,3,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,3,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,4,col_1,2da
+corte,produccion,20261201,produccion_20261201.pdf,1,5,4,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,4,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,5,col_1,6ta
+corte,produccion,20261201,produccion_20261201.pdf,1,5,5,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,5,col_7,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,6,col_2,Totales
+corte,produccion,20261201,produccion_20261201.pdf,1,5,6,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,6,col_4,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,6,col_5,0
+corte,produccion,20261201,produccion_20261201.pdf,1,5,6,col_6,0
+corte,produccion,20261201,produccion_20261201.pdf,1,6,1,col_1,Total General
+corte,produccion,20261201,produccion_20261201.pdf,1,6,1,col_2,0
+corte,produccion,20261201,produccion_20261201.pdf,1,6,1,col_3,0
+corte,produccion,20261201,produccion_20261201.pdf,1,6,1,col_4,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_1,0115-42405 - FASHION OSCURO
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_3,1er Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_4,2do Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_5,3er Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_6,Total
+corte,produccion,20261202,produccion_20261202.pdf,1,1,1,col_7,% Total
+corte,produccion,20261202,produccion_20261202.pdf,1,1,2,col_1,1ra
+corte,produccion,20261202,produccion_20261202.pdf,1,1,2,col_5,4863
+corte,produccion,20261202,produccion_20261202.pdf,1,1,2,col_6,4863
+corte,produccion,20261202,produccion_20261202.pdf,1,1,2,col_7,80.2
+corte,produccion,20261202,produccion_20261202.pdf,1,1,3,col_1,GTM
+corte,produccion,20261202,produccion_20261202.pdf,1,1,3,col_5,85
+corte,produccion,20261202,produccion_20261202.pdf,1,1,3,col_6,85
+corte,produccion,20261202,produccion_20261202.pdf,1,1,3,col_7,1.4
+corte,produccion,20261202,produccion_20261202.pdf,1,1,4,col_1,2da
+corte,produccion,20261202,produccion_20261202.pdf,1,1,4,col_5,1114
+corte,produccion,20261202,produccion_20261202.pdf,1,1,4,col_6,1114
+corte,produccion,20261202,produccion_20261202.pdf,1,1,4,col_7,18.4
+corte,produccion,20261202,produccion_20261202.pdf,1,1,5,col_1,6ta
+corte,produccion,20261202,produccion_20261202.pdf,1,1,5,col_5,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,5,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,5,col_7,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,6,col_2,Totales
+corte,produccion,20261202,produccion_20261202.pdf,1,1,6,col_3,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,6,col_4,0
+corte,produccion,20261202,produccion_20261202.pdf,1,1,6,col_5,6062
+corte,produccion,20261202,produccion_20261202.pdf,1,1,6,col_6,6062
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_1,0180-50885 - SATIN IRIS BLACK
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_3,1er Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_4,2do Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_5,3er Turno
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_6,Total
+corte,produccion,20261202,produccion_20261202.pdf,1,2,1,col_7,% Total
+corte,produccion,20261202,produccion_20261202.pdf,1,2,2,col_1,1ra
+corte,produccion,20261202,produccion_20261202.pdf,1,2,2,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,2,col_7,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,3,col_1,GTM
+corte,produccion,20261202,produccion_20261202.pdf,1,2,3,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,3,col_7,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,4,col_1,2da
+corte,produccion,20261202,produccion_20261202.pdf,1,2,4,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,4,col_7,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,5,col_1,6ta
+corte,produccion,20261202,produccion_20261202.pdf,1,2,5,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,5,col_7,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,6,col_2,Totales
+corte,produccion,20261202,produccion_20261202.pdf,1,2,6,col_3,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,6,col_4,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,6,col_5,0
+corte,produccion,20261202,produccion_20261202.pdf,1,2,6,col_6,0
+corte,produccion,20261202,produccion_20261202.pdf,1,3,1,col_1,Total General
+corte,produccion,20261202,produccion_20261202.pdf,1,3,1,col_2,0
+corte,produccion,20261202,produccion_20261202.pdf,1,3,1,col_3,0
+corte,produccion,20261202,produccion_20261202.pdf,1,3,1,col_4,6062
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_1,0115-42405 - FASHION OSCURO
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_3,1er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_4,2do Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_5,3er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_6,Total
+corte,produccion,20261203,produccion_20261203.pdf,1,1,1,col_7,% Total
+corte,produccion,20261203,produccion_20261203.pdf,1,1,2,col_1,1ra
+corte,produccion,20261203,produccion_20261203.pdf,1,1,2,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,2,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,3,col_1,GTM
+corte,produccion,20261203,produccion_20261203.pdf,1,1,3,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,3,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,4,col_1,2da
+corte,produccion,20261203,produccion_20261203.pdf,1,1,4,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,4,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,5,col_1,6ta
+corte,produccion,20261203,produccion_20261203.pdf,1,1,5,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,5,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,6,col_2,Totales
+corte,produccion,20261203,produccion_20261203.pdf,1,1,6,col_3,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,6,col_4,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,6,col_5,0
+corte,produccion,20261203,produccion_20261203.pdf,1,1,6,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_1,0105-43665 - FARINA
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_3,1er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_4,2do Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_5,3er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_6,Total
+corte,produccion,20261203,produccion_20261203.pdf,1,2,1,col_7,% Total
+corte,produccion,20261203,produccion_20261203.pdf,1,2,2,col_1,1ra
+corte,produccion,20261203,produccion_20261203.pdf,1,2,2,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,2,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,3,col_1,GTM
+corte,produccion,20261203,produccion_20261203.pdf,1,2,3,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,3,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,4,col_1,2da
+corte,produccion,20261203,produccion_20261203.pdf,1,2,4,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,4,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,5,col_1,6ta
+corte,produccion,20261203,produccion_20261203.pdf,1,2,5,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,5,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,6,col_2,Totales
+corte,produccion,20261203,produccion_20261203.pdf,1,2,6,col_3,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,6,col_4,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,6,col_5,0
+corte,produccion,20261203,produccion_20261203.pdf,1,2,6,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_1,0105-43769 - OXIGENO APT
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_3,1er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_4,2do Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_5,3er Turno
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_6,Total
+corte,produccion,20261203,produccion_20261203.pdf,1,3,1,col_7,% Total
+corte,produccion,20261203,produccion_20261203.pdf,1,3,2,col_1,1ra
+corte,produccion,20261203,produccion_20261203.pdf,1,3,2,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,2,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,3,col_1,GTM
+corte,produccion,20261203,produccion_20261203.pdf,1,3,3,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,3,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,4,col_1,2da
+corte,produccion,20261203,produccion_20261203.pdf,1,3,4,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,4,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,5,col_1,6ta
+corte,produccion,20261203,produccion_20261203.pdf,1,3,5,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,5,col_7,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,6,col_2,Totales
+corte,produccion,20261203,produccion_20261203.pdf,1,3,6,col_3,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,6,col_4,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,6,col_5,0
+corte,produccion,20261203,produccion_20261203.pdf,1,3,6,col_6,0
+corte,produccion,20261203,produccion_20261203.pdf,1,4,1,col_1,Total General
+corte,produccion,20261203,produccion_20261203.pdf,1,4,1,col_2,0
+corte,produccion,20261203,produccion_20261203.pdf,1,4,1,col_3,0
+corte,produccion,20261203,produccion_20261203.pdf,1,4,1,col_4,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_1,0115-43834 - LEGACY BLUE
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_3,1er Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_4,2do Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_5,3er Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_6,Total
+corte,produccion,20261204,produccion_20261204.pdf,1,1,1,col_7,% Total
+corte,produccion,20261204,produccion_20261204.pdf,1,1,2,col_1,1ra
+corte,produccion,20261204,produccion_20261204.pdf,1,1,2,col_3,518
+corte,produccion,20261204,produccion_20261204.pdf,1,1,2,col_6,518
+corte,produccion,20261204,produccion_20261204.pdf,1,1,2,col_7,65.8
+corte,produccion,20261204,produccion_20261204.pdf,1,1,3,col_1,GTM
+corte,produccion,20261204,produccion_20261204.pdf,1,1,3,col_3,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,3,col_6,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,3,col_7,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,4,col_1,2da
+corte,produccion,20261204,produccion_20261204.pdf,1,1,4,col_3,64
+corte,produccion,20261204,produccion_20261204.pdf,1,1,4,col_6,64
+corte,produccion,20261204,produccion_20261204.pdf,1,1,4,col_7,8.1
+corte,produccion,20261204,produccion_20261204.pdf,1,1,5,col_1,6ta
+corte,produccion,20261204,produccion_20261204.pdf,1,1,5,col_3,205
+corte,produccion,20261204,produccion_20261204.pdf,1,1,5,col_6,205
+corte,produccion,20261204,produccion_20261204.pdf,1,1,5,col_7,26
+corte,produccion,20261204,produccion_20261204.pdf,1,1,6,col_2,Totales
+corte,produccion,20261204,produccion_20261204.pdf,1,1,6,col_3,787
+corte,produccion,20261204,produccion_20261204.pdf,1,1,6,col_4,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,6,col_5,0
+corte,produccion,20261204,produccion_20261204.pdf,1,1,6,col_6,787
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_1,0105-43836 - BD-11 OPTIC WHITE
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_3,1er Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_4,2do Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_5,3er Turno
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_6,Total
+corte,produccion,20261204,produccion_20261204.pdf,1,2,1,col_7,% Total
+corte,produccion,20261204,produccion_20261204.pdf,1,2,2,col_1,1ra
+corte,produccion,20261204,produccion_20261204.pdf,1,2,2,col_3,1975
+corte,produccion,20261204,produccion_20261204.pdf,1,2,2,col_6,1975
+corte,produccion,20261204,produccion_20261204.pdf,1,2,2,col_7,60.9
+corte,produccion,20261204,produccion_20261204.pdf,1,2,3,col_1,GTM
+corte,produccion,20261204,produccion_20261204.pdf,1,2,3,col_3,251
+corte,produccion,20261204,produccion_20261204.pdf,1,2,3,col_6,251
+corte,produccion,20261204,produccion_20261204.pdf,1,2,3,col_7,7.7
+corte,produccion,20261204,produccion_20261204.pdf,1,2,4,col_1,2da
+corte,produccion,20261204,produccion_20261204.pdf,1,2,4,col_3,721
+corte,produccion,20261204,produccion_20261204.pdf,1,2,4,col_6,721
+corte,produccion,20261204,produccion_20261204.pdf,1,2,4,col_7,22.2
+corte,produccion,20261204,produccion_20261204.pdf,1,2,5,col_1,6ta
+corte,produccion,20261204,produccion_20261204.pdf,1,2,5,col_3,296
+corte,produccion,20261204,produccion_20261204.pdf,1,2,5,col_6,296
+corte,produccion,20261204,produccion_20261204.pdf,1,2,5,col_7,9.1
+corte,produccion,20261204,produccion_20261204.pdf,1,2,6,col_2,Totales
+corte,produccion,20261204,produccion_20261204.pdf,1,2,6,col_3,3243
+corte,produccion,20261204,produccion_20261204.pdf,1,2,6,col_4,0
+corte,produccion,20261204,produccion_20261204.pdf,1,2,6,col_5,0
+corte,produccion,20261204,produccion_20261204.pdf,1,2,6,col_6,3243
+corte,produccion,20261204,produccion_20261204.pdf,1,3,1,col_1,Total General
+corte,produccion,20261204,produccion_20261204.pdf,1,3,1,col_2,4030
+corte,produccion,20261204,produccion_20261204.pdf,1,3,1,col_3,0
+corte,produccion,20261204,produccion_20261204.pdf,1,3,1,col_4,0
+corte,produccion,20261205,produccion_20261205.pdf,1,1,1,col_1,Total General
+corte,produccion,20261206,produccion_20261206.pdf,1,1,1,col_1,Total General
+corte,produccion,20261207,produccion_20261207.pdf,1,1,1,col_1,Total General
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_1,0105-28502 - OXIGENO
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_3,1er Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_4,2do Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_5,3er Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_6,Total
+corte,produccion,20261208,produccion_20261208.pdf,1,1,1,col_7,% Total
+corte,produccion,20261208,produccion_20261208.pdf,1,1,2,col_1,1ra
+corte,produccion,20261208,produccion_20261208.pdf,1,1,2,col_4,2673
+corte,produccion,20261208,produccion_20261208.pdf,1,1,2,col_6,2673
+corte,produccion,20261208,produccion_20261208.pdf,1,1,2,col_7,82.4
+corte,produccion,20261208,produccion_20261208.pdf,1,1,3,col_1,GTM
+corte,produccion,20261208,produccion_20261208.pdf,1,1,3,col_4,140
+corte,produccion,20261208,produccion_20261208.pdf,1,1,3,col_6,140
+corte,produccion,20261208,produccion_20261208.pdf,1,1,3,col_7,4.3
+corte,produccion,20261208,produccion_20261208.pdf,1,1,4,col_1,2da
+corte,produccion,20261208,produccion_20261208.pdf,1,1,4,col_4,333
+corte,produccion,20261208,produccion_20261208.pdf,1,1,4,col_6,333
+corte,produccion,20261208,produccion_20261208.pdf,1,1,4,col_7,10.3
+corte,produccion,20261208,produccion_20261208.pdf,1,1,5,col_1,6ta
+corte,produccion,20261208,produccion_20261208.pdf,1,1,5,col_4,96
+corte,produccion,20261208,produccion_20261208.pdf,1,1,5,col_6,96
+corte,produccion,20261208,produccion_20261208.pdf,1,1,5,col_7,3
+corte,produccion,20261208,produccion_20261208.pdf,1,1,6,col_2,Totales
+corte,produccion,20261208,produccion_20261208.pdf,1,1,6,col_3,0
+corte,produccion,20261208,produccion_20261208.pdf,1,1,6,col_4,3242
+corte,produccion,20261208,produccion_20261208.pdf,1,1,6,col_5,0
+corte,produccion,20261208,produccion_20261208.pdf,1,1,6,col_6,3242
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_1,0105-43836 - BD-11 OPTIC WHITE
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_3,1er Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_4,2do Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_5,3er Turno
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_6,Total
+corte,produccion,20261208,produccion_20261208.pdf,1,2,1,col_7,% Total
+corte,produccion,20261208,produccion_20261208.pdf,1,2,2,col_1,1ra
+corte,produccion,20261208,produccion_20261208.pdf,1,2,2,col_6,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,2,col_7,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,3,col_1,GTM
+corte,produccion,20261208,produccion_20261208.pdf,1,2,3,col_6,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,3,col_7,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,4,col_1,2da
+corte,produccion,20261208,produccion_20261208.pdf,1,2,4,col_6,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,4,col_7,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,5,col_1,6ta
+corte,produccion,20261208,produccion_20261208.pdf,1,2,5,col_6,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,5,col_7,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,6,col_2,Totales
+corte,produccion,20261208,produccion_20261208.pdf,1,2,6,col_3,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,6,col_4,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,6,col_5,0
+corte,produccion,20261208,produccion_20261208.pdf,1,2,6,col_6,0
+corte,produccion,20261208,produccion_20261208.pdf,1,3,1,col_1,Total General
+corte,produccion,20261208,produccion_20261208.pdf,1,3,1,col_2,0
+corte,produccion,20261208,produccion_20261208.pdf,1,3,1,col_3,3242
+corte,produccion,20261208,produccion_20261208.pdf,1,3,1,col_4,0
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_1,1
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_2,14
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_3,FALLA OPERATIVA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_4,4.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_5,33.33
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,3,col_1,2
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,3,col_2,17
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,3,col_3,FALLA ELECTRONICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,3,col_4,3.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,3,col_5,25.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,4,col_1,3
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,4,col_2,15
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,4,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,4,col_4,1.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,4,col_5,8.33
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,5,col_1,4
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,5,col_2,16
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,5,col_3,FALLA MECANICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,5,col_4,0.50
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,5,col_5,4.17
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_1,1
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_2,17
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_3,FALLA ELECTRONICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_4,3.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_5,25.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_1,2
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_2,16
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_3,FALLA MECANICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_4,0.50
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_5,4.17
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_1,Item
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_2,Codigo
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_3,Causa
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_1,1
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_2,17
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_3,FALLA ELECTRONICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_4,6.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_5,12.50
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_1,2
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_2,14
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_3,FALLA OPERATIVA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_4,4.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_5,33.33
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_1,3
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_2,16
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_3,FALLA MECANICA.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_4,1.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_5,2.08
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_1,4
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_2,15
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_4,1.00
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_5,8.33
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,2,col_2,28800 mts
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,3,col_2,17276 mts
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,4,col_2,12.00 hrs.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,5,col_2,21600 mts.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,6,col_2,10076 mts.
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,7,col_2,-18.4 hrs.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_1,1
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_2,33
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_4,9.75
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_5,81.25
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_1,2
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_2,15
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_4,8.00
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_5,100.00
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_1,1
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_2,33
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_4,4.98
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_5,41.50
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_1,2
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_2,16
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_3,FALLA MECANICA.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_4,0.95
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_5,7.92
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_1,Item
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_2,Codigo
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_3,Causa
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_1,1
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_2,33
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_4,14.73
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_5,4.91
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_1,2
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_2,15
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_4,8.00
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_5,100.00
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_1,3
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_2,16
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_3,FALLA MECANICA.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_4,0.95
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_5,7.92
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,2,col_2,28800 mts
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,3,col_2,11361 mts
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,4,col_2,23.68 hrs.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,5,col_2,42624 mts.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,6,col_2,25185 mts.
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,4,7,col_2,-10.01 hrs.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_1,1
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_2,33
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_4,7.50
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_5,62.50
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_1,2
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_2,15
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_4,7.00
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_5,58.33
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_1,Item
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_2,Codigo
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_3,Causa
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_1,1
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_2,33
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_4,7.50
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_5,62.50
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_1,2
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_2,15
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_3,FALLA POR INSTRUMENTACION.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_4,7.00
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_5,58.33
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_2,28800 mts
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_2,18541 mts
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_2,14.50 hrs.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_2,26100 mts.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_2,15841 mts.
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_2,-15.2 hrs.
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_1,1
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_2,49
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_3,FALTA DE TELA REVISADA
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_4,3.00
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_5,37.50
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,3,col_1,2
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,3,col_2,33
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,3,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,3,col_4,2.98
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,3,col_5,37.25
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_1,1
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_2,49
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_3,FALTA DE TELA REVISADA
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_4,7.50
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_5,93.75
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_1,Item
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_2,Codigo
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_3,Causa
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_1,1
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_2,49
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_3,FALTA DE TELA REVISADA
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_4,10.50
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_5,32.81
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_1,2
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_2,33
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_3,FALLA DE SISTEMA
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_4,2.98
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_5,37.25
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,2,col_2,28800 mts
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,3,col_2,4030 mts
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,4,col_2,13.48 hrs.
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,5,col_2,24264 mts.
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,6,col_2,-506 mts.
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,4,7,col_2,-24.28 hrs.
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_1,Item
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_2,Codigo
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_3,Causa
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_2,28800 mts
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_2,mts
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_2,0 hrs.
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_2,0 mts.
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_2,-28800 mts.
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_2,-40 hrs.
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_1,Item
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_2,Codigo
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_3,Causa
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_2,28800 mts
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_2,mts
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_2,0 hrs.
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_2,0 mts.
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_2,-28800 mts.
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_2,-40 hrs.
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_1,Item
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_2,Codigo
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_3,Causa
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_2,28800 mts
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_2,mts
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_2,0 hrs.
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_2,0 mts.
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_2,-28800 mts.
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_2,-40 hrs.
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_1,1
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_2,49
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_3,FALTA DE TELA REVISADA
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_4,16.00
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_5,133.33
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,1,col_1,Resumen por Causa:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_1,Item
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_2,Codigo
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_3,Causa
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_4,Horas Perdidas
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_5,% Tiempo Perdido
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_1,1
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_2,49
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_3,FALTA DE TELA REVISADA
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_4,16.00
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_5,14.81
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,1,col_1,Resumen Produccion del dia:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_1,Total produccion esperada:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_2,28800 mts
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_1,Total produccion Real:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_2,9514 mts
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_1,Total Tiempos perdidos:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_2,16.00 hrs.
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,5,col_1,Total Produccion Perdida:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,5,col_2,28800 mts.
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,6,col_1,Diferencia:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,6,col_2,9514 mts.
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,7,col_1,tiempo perdido por justificar:
+corte,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,7,col_2,-18.71 hrs.
+corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
+corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261202,inventario_20261202.pdf,1,1,1,col_1,Item
+corte,inventario,20261202,inventario_20261202.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261202,inventario_20261202.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261202,inventario_20261202.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261203,inventario_20261203.pdf,1,1,1,col_1,Item
+corte,inventario,20261203,inventario_20261203.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261203,inventario_20261203.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261203,inventario_20261203.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261204,inventario_20261204.pdf,1,1,1,col_1,Item
+corte,inventario,20261204,inventario_20261204.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261204,inventario_20261204.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261204,inventario_20261204.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261205,inventario_20261205.pdf,1,1,1,col_1,Item
+corte,inventario,20261205,inventario_20261205.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261205,inventario_20261205.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261205,inventario_20261205.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261206,inventario_20261206.pdf,1,1,1,col_1,Item
+corte,inventario,20261206,inventario_20261206.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261206,inventario_20261206.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261206,inventario_20261206.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261207,inventario_20261207.pdf,1,1,1,col_1,Item
+corte,inventario,20261207,inventario_20261207.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261207,inventario_20261207.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261207,inventario_20261207.pdf,1,1,1,col_4,Mts.:
+corte,inventario,20261208,inventario_20261208.pdf,1,1,1,col_1,Item
+corte,inventario,20261208,inventario_20261208.pdf,1,1,1,col_2,Referencia
+corte,inventario,20261208,inventario_20261208.pdf,1,1,1,col_3,Estilo
+corte,inventario,20261208,inventario_20261208.pdf,1,1,1,col_4,Mts.:
 revision,produccion,20261201,produccion_20261201.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
 revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_1,1
 revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_2,551714
@@ -331,6 +1024,755 @@ revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
 revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
 revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
 revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+revision,produccion,20261201,produccion_20261201.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_1,1
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_2,551714
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_3,"SABINO, RODRIGUEZ"
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_4,0115-43834
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_5,LEGACY BLUE
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_6,102197
+revision,produccion,20261201,produccion_20261201.pdf,1,1,2,col_7,3115
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_1,2
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_2,551723
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_4,0115-42405
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_5,FASHION OSCURO
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_6,402006
+revision,produccion,20261201,produccion_20261201.pdf,1,1,3,col_7,6048
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_1,3
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_2,551725
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_4,0105-43665
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_5,FARINA
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_6,302003
+revision,produccion,20261201,produccion_20261201.pdf,1,1,4,col_7,3733
+revision,produccion,20261201,produccion_20261201.pdf,1,2,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_1,1
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_2,551715
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_3,"ALEXANDER, MEJIAS"
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_4,0105-28502
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_5,OXIGENO
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_6,0
+revision,produccion,20261201,produccion_20261201.pdf,1,2,2,col_7,1807
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_1,2
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_2,551726
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_4,0115-42405
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_5,FASHION OSCURO
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_6,402006
+revision,produccion,20261201,produccion_20261201.pdf,1,2,3,col_7,6102
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_1,3
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_2,551727
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_4,0105-43665
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_5,FARINA
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_6,302003
+revision,produccion,20261201,produccion_20261201.pdf,1,2,4,col_7,2420
+revision,produccion,20261201,produccion_20261201.pdf,1,3,1,col_1,Resumen por Maquina:
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_1,Item
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_2,Codigo
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_3,Maquina
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261201,produccion_20261201.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_1,1
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_2,149
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_3,REVISADORA # 01
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_4,12896
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_5,36000
+revision,produccion,20261201,produccion_20261201.pdf,1,3,3,col_6,35.82
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_1,1
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_2,150
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_3,REVISADORA # 02
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_4,10329
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_5,36000
+revision,produccion,20261201,produccion_20261201.pdf,1,3,4,col_6,28.69
+revision,produccion,20261201,produccion_20261201.pdf,1,4,1,col_1,Total ======>
+revision,produccion,20261201,produccion_20261201.pdf,1,4,1,col_2,23225
+revision,produccion,20261201,produccion_20261201.pdf,1,4,1,col_3,36000
+revision,produccion,20261201,produccion_20261201.pdf,1,4,1,col_4,64.51
+revision,produccion,20261201,produccion_20261201.pdf,1,5,1,col_1,Resumen por Operario:
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_1,Item
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_2,Nombres
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_3,Apellidos
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_4,Produccion Mts.
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_5,Esperado en Mts
+revision,produccion,20261201,produccion_20261201.pdf,1,5,2,col_6,% Efectividad
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_1,1
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_2,SABINO
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_3,RODRIGUEZ
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_4,3115
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_5,12000
+revision,produccion,20261201,produccion_20261201.pdf,1,5,3,col_6,25.96
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_1,2
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_2,CARLA
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_3,GUTIERREZ
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_4,9781
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_5,12000
+revision,produccion,20261201,produccion_20261201.pdf,1,5,4,col_6,81.51
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_1,3
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_2,ALEXANDER
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_3,MEJIAS
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_4,1807
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_5,12000
+revision,produccion,20261201,produccion_20261201.pdf,1,5,5,col_6,15.06
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_1,4
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_2,RAMON
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_3,VASQUEZ
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_4,8522
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_5,12000
+revision,produccion,20261201,produccion_20261201.pdf,1,5,6,col_6,71.02
+revision,produccion,20261202,produccion_20261202.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_1,1
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_2,552231
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_3,"SABINO, RODRIGUEZ"
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_4,0105-43665
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_5,FARINA
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_6,302003
+revision,produccion,20261202,produccion_20261202.pdf,1,1,2,col_7,6288
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_1,2
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_2,552245
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_4,0105-43836
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_5,BD-11 OPTIC WHITE
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_6,310726
+revision,produccion,20261202,produccion_20261202.pdf,1,1,3,col_7,2169
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_1,3
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_2,552246
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_4,0105-43769
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_5,OXIGENO APT
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_6,200002
+revision,produccion,20261202,produccion_20261202.pdf,1,1,4,col_7,2540
+revision,produccion,20261202,produccion_20261202.pdf,1,2,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_1,1
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_2,552247
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_4,0105-43836
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_5,BD-11 OPTIC WHITE
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_6,310721
+revision,produccion,20261202,produccion_20261202.pdf,1,2,2,col_7,1100
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_1,2
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_2,552248
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_4,0105-43769
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_5,OXIGENO APT
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_6,200002
+revision,produccion,20261202,produccion_20261202.pdf,1,2,3,col_7,2105
+revision,produccion,20261202,produccion_20261202.pdf,1,3,1,col_1,Resumen por Maquina:
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_1,Item
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_2,Codigo
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_3,Maquina
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261202,produccion_20261202.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_1,1
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_2,149
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_3,REVISADORA # 01
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_4,10997
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_5,36000
+revision,produccion,20261202,produccion_20261202.pdf,1,3,3,col_6,30.55
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_1,1
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_2,150
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_3,REVISADORA # 02
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_4,3205
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_5,36000
+revision,produccion,20261202,produccion_20261202.pdf,1,3,4,col_6,8.90
+revision,produccion,20261202,produccion_20261202.pdf,1,4,1,col_1,Total ======>
+revision,produccion,20261202,produccion_20261202.pdf,1,4,1,col_2,14202
+revision,produccion,20261202,produccion_20261202.pdf,1,4,1,col_3,36000
+revision,produccion,20261202,produccion_20261202.pdf,1,4,1,col_4,39.45
+revision,produccion,20261202,produccion_20261202.pdf,1,5,1,col_1,Resumen por Operario:
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_1,Item
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_2,Nombres
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_3,Apellidos
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_4,Produccion Mts.
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_5,Esperado en Mts
+revision,produccion,20261202,produccion_20261202.pdf,1,5,2,col_6,% Efectividad
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_1,1
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_2,SABINO
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_3,RODRIGUEZ
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_4,6288
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_5,12000
+revision,produccion,20261202,produccion_20261202.pdf,1,5,3,col_6,52.40
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_1,2
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_2,CARLA
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_3,GUTIERREZ
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_4,4709
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_5,12000
+revision,produccion,20261202,produccion_20261202.pdf,1,5,4,col_6,39.24
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_1,3
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_2,RAMON
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_3,VASQUEZ
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_4,3205
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_5,12000
+revision,produccion,20261202,produccion_20261202.pdf,1,5,5,col_6,26.71
+revision,produccion,20261203,produccion_20261203.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_1,1
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_2,552648
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_3,"SABINO, RODRIGUEZ"
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_4,0105-43769
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_5,OXIGENO APT
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_6,0
+revision,produccion,20261203,produccion_20261203.pdf,1,1,2,col_7,0
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_1,2
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_2,552948
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_4,0105-28502
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_5,OXIGENO
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_6,0
+revision,produccion,20261203,produccion_20261203.pdf,1,1,3,col_7,0
+revision,produccion,20261203,produccion_20261203.pdf,1,2,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_1,1
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_2,552947
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_4,0105-28502
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_5,OXIGENO
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_6,0
+revision,produccion,20261203,produccion_20261203.pdf,1,2,2,col_7,0
+revision,produccion,20261203,produccion_20261203.pdf,1,3,1,col_1,Resumen por Maquina:
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_1,Item
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_2,Codigo
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_3,Maquina
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261203,produccion_20261203.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_1,1
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_2,149
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_3,REVISADORA # 01
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_4,0
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_5,36000
+revision,produccion,20261203,produccion_20261203.pdf,1,3,3,col_6,0.00
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_1,1
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_2,150
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_3,REVISADORA # 02
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_4,0
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_5,36000
+revision,produccion,20261203,produccion_20261203.pdf,1,3,4,col_6,0.00
+revision,produccion,20261203,produccion_20261203.pdf,1,4,1,col_1,Total ======>
+revision,produccion,20261203,produccion_20261203.pdf,1,4,1,col_2,0
+revision,produccion,20261203,produccion_20261203.pdf,1,4,1,col_3,36000
+revision,produccion,20261203,produccion_20261203.pdf,1,4,1,col_4,0.00
+revision,produccion,20261203,produccion_20261203.pdf,1,5,1,col_1,Resumen por Operario:
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_1,Item
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_2,Nombres
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_3,Apellidos
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_4,Produccion Mts.
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_5,Esperado en Mts
+revision,produccion,20261203,produccion_20261203.pdf,1,5,2,col_6,% Efectividad
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_1,1
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_2,SABINO
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_3,RODRIGUEZ
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_4,0
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_5,12000
+revision,produccion,20261203,produccion_20261203.pdf,1,5,3,col_6,0.00
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_1,2
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_2,CARLA
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_3,GUTIERREZ
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_4,0
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_5,12000
+revision,produccion,20261203,produccion_20261203.pdf,1,5,4,col_6,0.00
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_1,3
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_2,RAMON
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_3,VASQUEZ
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_4,0
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_5,12000
+revision,produccion,20261203,produccion_20261203.pdf,1,5,5,col_6,0.00
+revision,produccion,20261204,produccion_20261204.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_1,1
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_2,552946
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_4,0105-28502
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_5,OXIGENO
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_6,0
+revision,produccion,20261204,produccion_20261204.pdf,1,1,2,col_7,0
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_1,2
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_2,553388
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_3,"SABINO, RODRIGUEZ"
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_4,0105-28502
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_5,OXIGENO
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_6,0
+revision,produccion,20261204,produccion_20261204.pdf,1,1,3,col_7,1
+revision,produccion,20261204,produccion_20261204.pdf,1,2,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_1,1
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_2,552945
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_4,0105-28502
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_5,OXIGENO
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_6,0
+revision,produccion,20261204,produccion_20261204.pdf,1,2,2,col_7,0
+revision,produccion,20261204,produccion_20261204.pdf,1,3,1,col_1,Resumen por Maquina:
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_1,Item
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_2,Codigo
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_3,Maquina
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261204,produccion_20261204.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_1,1
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_2,149
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_3,REVISADORA # 01
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_4,1
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_5,36000
+revision,produccion,20261204,produccion_20261204.pdf,1,3,3,col_6,0.00
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_1,1
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_2,150
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_3,REVISADORA # 02
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_4,0
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_5,36000
+revision,produccion,20261204,produccion_20261204.pdf,1,3,4,col_6,0.00
+revision,produccion,20261204,produccion_20261204.pdf,1,4,1,col_1,Total ======>
+revision,produccion,20261204,produccion_20261204.pdf,1,4,1,col_2,1
+revision,produccion,20261204,produccion_20261204.pdf,1,4,1,col_3,36000
+revision,produccion,20261204,produccion_20261204.pdf,1,4,1,col_4,0.00
+revision,produccion,20261204,produccion_20261204.pdf,1,5,1,col_1,Resumen por Operario:
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_1,Item
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_2,Nombres
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_3,Apellidos
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_4,Produccion Mts.
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_5,Esperado en Mts
+revision,produccion,20261204,produccion_20261204.pdf,1,5,2,col_6,% Efectividad
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_1,1
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_2,CARLA
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_3,GUTIERREZ
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_4,0
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_5,12000
+revision,produccion,20261204,produccion_20261204.pdf,1,5,3,col_6,0.00
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_1,2
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_2,SABINO
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_3,RODRIGUEZ
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_4,1
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_5,12000
+revision,produccion,20261204,produccion_20261204.pdf,1,5,4,col_6,0.01
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_1,3
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_2,RAMON
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_3,VASQUEZ
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_4,0
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_5,12000
+revision,produccion,20261204,produccion_20261204.pdf,1,5,5,col_6,0.00
+revision,produccion,20261205,produccion_20261205.pdf,1,1,1,col_1,Resumen por Maquina:
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_1,Item
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_2,Codigo
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_3,Maquina
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_4,Produccion Mts.
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_5,Esperado en Mts
+revision,produccion,20261205,produccion_20261205.pdf,1,1,2,col_6,% Efectividad
+revision,produccion,20261205,produccion_20261205.pdf,1,1,3,col_1,1
+revision,produccion,20261205,produccion_20261205.pdf,1,1,3,col_2,149
+revision,produccion,20261205,produccion_20261205.pdf,1,1,3,col_3,REVISADORA # 01
+revision,produccion,20261205,produccion_20261205.pdf,1,1,3,col_4,0
+revision,produccion,20261205,produccion_20261205.pdf,1,1,3,col_6,0.00
+revision,produccion,20261205,produccion_20261205.pdf,1,1,4,col_1,1
+revision,produccion,20261205,produccion_20261205.pdf,1,1,4,col_2,150
+revision,produccion,20261205,produccion_20261205.pdf,1,1,4,col_3,REVISADORA # 02
+revision,produccion,20261205,produccion_20261205.pdf,1,1,4,col_4,0
+revision,produccion,20261205,produccion_20261205.pdf,1,1,4,col_6,0.00
+revision,produccion,20261205,produccion_20261205.pdf,1,2,1,col_1,Total ======>
+revision,produccion,20261205,produccion_20261205.pdf,1,2,1,col_2,0
+revision,produccion,20261205,produccion_20261205.pdf,1,2,1,col_4,0.00
+revision,produccion,20261205,produccion_20261205.pdf,1,3,1,col_1,Resumen por Operario:
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_1,Item
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_2,Nombres
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_3,Apellidos
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261205,produccion_20261205.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261206,produccion_20261206.pdf,1,1,1,col_1,Resumen por Maquina:
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_1,Item
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_2,Codigo
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_3,Maquina
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_4,Produccion Mts.
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_5,Esperado en Mts
+revision,produccion,20261206,produccion_20261206.pdf,1,1,2,col_6,% Efectividad
+revision,produccion,20261206,produccion_20261206.pdf,1,1,3,col_1,1
+revision,produccion,20261206,produccion_20261206.pdf,1,1,3,col_2,149
+revision,produccion,20261206,produccion_20261206.pdf,1,1,3,col_3,REVISADORA # 01
+revision,produccion,20261206,produccion_20261206.pdf,1,1,3,col_4,0
+revision,produccion,20261206,produccion_20261206.pdf,1,1,3,col_6,0.00
+revision,produccion,20261206,produccion_20261206.pdf,1,1,4,col_1,1
+revision,produccion,20261206,produccion_20261206.pdf,1,1,4,col_2,150
+revision,produccion,20261206,produccion_20261206.pdf,1,1,4,col_3,REVISADORA # 02
+revision,produccion,20261206,produccion_20261206.pdf,1,1,4,col_4,0
+revision,produccion,20261206,produccion_20261206.pdf,1,1,4,col_6,0.00
+revision,produccion,20261206,produccion_20261206.pdf,1,2,1,col_1,Total ======>
+revision,produccion,20261206,produccion_20261206.pdf,1,2,1,col_2,0
+revision,produccion,20261206,produccion_20261206.pdf,1,2,1,col_4,0.00
+revision,produccion,20261206,produccion_20261206.pdf,1,3,1,col_1,Resumen por Operario:
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_1,Item
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_2,Nombres
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_3,Apellidos
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261206,produccion_20261206.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261207,produccion_20261207.pdf,1,1,1,col_1,Resumen por Maquina:
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_1,Item
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_2,Codigo
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_3,Maquina
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_4,Produccion Mts.
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_5,Esperado en Mts
+revision,produccion,20261207,produccion_20261207.pdf,1,1,2,col_6,% Efectividad
+revision,produccion,20261207,produccion_20261207.pdf,1,1,3,col_1,1
+revision,produccion,20261207,produccion_20261207.pdf,1,1,3,col_2,149
+revision,produccion,20261207,produccion_20261207.pdf,1,1,3,col_3,REVISADORA # 01
+revision,produccion,20261207,produccion_20261207.pdf,1,1,3,col_4,0
+revision,produccion,20261207,produccion_20261207.pdf,1,1,3,col_6,0.00
+revision,produccion,20261207,produccion_20261207.pdf,1,1,4,col_1,1
+revision,produccion,20261207,produccion_20261207.pdf,1,1,4,col_2,150
+revision,produccion,20261207,produccion_20261207.pdf,1,1,4,col_3,REVISADORA # 02
+revision,produccion,20261207,produccion_20261207.pdf,1,1,4,col_4,0
+revision,produccion,20261207,produccion_20261207.pdf,1,1,4,col_6,0.00
+revision,produccion,20261207,produccion_20261207.pdf,1,2,1,col_1,Total ======>
+revision,produccion,20261207,produccion_20261207.pdf,1,2,1,col_2,0
+revision,produccion,20261207,produccion_20261207.pdf,1,2,1,col_4,0.00
+revision,produccion,20261207,produccion_20261207.pdf,1,3,1,col_1,Resumen por Operario:
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_1,Item
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_2,Nombres
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_3,Apellidos
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261207,produccion_20261207.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261208,produccion_20261208.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_1,1
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_2,554222
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_3,"CARLA , GUTIERREZ"
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_4,0105-28502
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_5,OXIGENO
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_6,200003
+revision,produccion,20261208,produccion_20261208.pdf,1,1,2,col_7,3560
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_1,2
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_2,554243
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_3,"SABINO, RODRIGUEZ"
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_4,0105-43836
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_5,BD-11 OPTIC WHITE
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_6,200089
+revision,produccion,20261208,produccion_20261208.pdf,1,1,3,col_7,8597
+revision,produccion,20261208,produccion_20261208.pdf,1,2,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_1,1
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_2,554239
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_4,0105-28502
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_5,OXIGENO
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_6,200003
+revision,produccion,20261208,produccion_20261208.pdf,1,2,2,col_7,1545
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_1,2
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_2,554240
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_3,"RAMON, VASQUEZ"
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_4,0105-43836
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_5,BD-11 OPTIC WHITE
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_6,200089
+revision,produccion,20261208,produccion_20261208.pdf,1,2,3,col_7,1600
+revision,produccion,20261208,produccion_20261208.pdf,1,3,1,col_1,Resumen por Maquina:
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_1,Item
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_2,Codigo
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_3,Maquina
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_4,Produccion Mts.
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_5,Esperado en Mts
+revision,produccion,20261208,produccion_20261208.pdf,1,3,2,col_6,% Efectividad
+revision,produccion,20261208,produccion_20261208.pdf,1,3,3,col_1,1
+revision,produccion,20261208,produccion_20261208.pdf,1,3,3,col_2,149
+revision,produccion,20261208,produccion_20261208.pdf,1,3,3,col_3,REVISADORA # 01
+revision,produccion,20261208,produccion_20261208.pdf,1,3,3,col_4,12157
+revision,produccion,20261208,produccion_20261208.pdf,1,3,3,col_6,0.00
+revision,produccion,20261208,produccion_20261208.pdf,1,3,4,col_1,1
+revision,produccion,20261208,produccion_20261208.pdf,1,3,4,col_2,150
+revision,produccion,20261208,produccion_20261208.pdf,1,3,4,col_3,REVISADORA # 02
+revision,produccion,20261208,produccion_20261208.pdf,1,3,4,col_4,3145
+revision,produccion,20261208,produccion_20261208.pdf,1,3,4,col_6,0.00
+revision,produccion,20261208,produccion_20261208.pdf,1,4,1,col_1,Total ======>
+revision,produccion,20261208,produccion_20261208.pdf,1,4,1,col_2,15302
+revision,produccion,20261208,produccion_20261208.pdf,1,4,1,col_4,0.00
+revision,produccion,20261208,produccion_20261208.pdf,1,5,1,col_1,Resumen por Operario:
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_1,Item
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_2,Nombres
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_3,Apellidos
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_4,Produccion Mts.
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_5,Esperado en Mts
+revision,produccion,20261208,produccion_20261208.pdf,1,5,2,col_6,% Efectividad
+revision,produccion,20261208,produccion_20261208.pdf,1,5,3,col_1,1
+revision,produccion,20261208,produccion_20261208.pdf,1,5,3,col_2,CARLA
+revision,produccion,20261208,produccion_20261208.pdf,1,5,3,col_3,GUTIERREZ
+revision,produccion,20261208,produccion_20261208.pdf,1,5,3,col_4,3560
+revision,produccion,20261208,produccion_20261208.pdf,1,5,3,col_6,0.00
+revision,produccion,20261208,produccion_20261208.pdf,1,5,4,col_1,2
+revision,produccion,20261208,produccion_20261208.pdf,1,5,4,col_2,SABINO
+revision,produccion,20261208,produccion_20261208.pdf,1,5,4,col_3,RODRIGUEZ
+revision,produccion,20261208,produccion_20261208.pdf,1,5,4,col_4,8597
+revision,produccion,20261208,produccion_20261208.pdf,1,5,4,col_6,0.00
+revision,produccion,20261208,produccion_20261208.pdf,1,5,5,col_1,3
+revision,produccion,20261208,produccion_20261208.pdf,1,5,5,col_2,RAMON
+revision,produccion,20261208,produccion_20261208.pdf,1,5,5,col_3,VASQUEZ
+revision,produccion,20261208,produccion_20261208.pdf,1,5,5,col_4,3145
+revision,produccion,20261208,produccion_20261208.pdf,1,5,5,col_6,0.00
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_1,1
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_2,48
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_4,9.32
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_5,77.67
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_1,1
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_2,48
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_4,3.00
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_5,25.00
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_1,Item
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_2,Codigo
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_3,Causa
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_1,1
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_2,48
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_4,12.32
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_5,11.41
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,2,col_2,28800 mts
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,3,col_2,23225 mts
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,4,col_2,12.32 hrs.
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,5,col_2,22176 mts.
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,6,col_2,16601 mts.
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,4,7,col_2,-14.78 hrs.
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_1,1
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_2,48
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_4,27.63
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_5,230.25
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_1,2
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_2,33
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_3,FALLA DE SISTEMA
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_4,4.30
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_5,35.83
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_1,Item
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_2,Codigo
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_3,Causa
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_1,1
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_2,48
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_4,27.63
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_5,57.56
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_1,2
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_2,33
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_3,FALLA DE SISTEMA
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_4,4.30
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_5,35.83
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_2,28800 mts
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_2,14202 mts
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_2,31.93 hrs.
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_2,57474 mts.
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,6,col_2,42876 mts.
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,7,col_2,-0.18 hrs.
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_1,1
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_2,48
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_4,35.98
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_5,299.83
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_1,Item
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_2,Codigo
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_3,Causa
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_1,1
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_2,48
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_4,35.98
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_5,74.96
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_2,28800 mts
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_2,0 mts
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_2,35.98 hrs.
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_2,64764 mts.
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_2,35964 mts.
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_2,-4.02 hrs.
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_1,1
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_2,48
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_4,32.00
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_5,266.67
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_1,Item
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_2,Codigo
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_3,Causa
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_1,1
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_2,48
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_4,32.00
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_5,66.67
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_2,28800 mts
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_2,1 mts
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_2,32.00 hrs.
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,5,col_2,57600 mts.
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,6,col_2,28801 mts.
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,7,col_2,-8 hrs.
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_1,Item
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_2,Codigo
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_3,Causa
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_2,28800 mts
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_2,mts
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_2,0 hrs.
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_2,0 mts.
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_2,-28800 mts.
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_2,-40 hrs.
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_1,Item
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_2,Codigo
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_3,Causa
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_2,28800 mts
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_2,mts
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_2,0 hrs.
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_2,0 mts.
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_2,-28800 mts.
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_2,-40 hrs.
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_1,Item
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_2,Codigo
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_3,Causa
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_2,28800 mts
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_2,mts
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_2,0 hrs.
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_2,0 mts.
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_2,-28800 mts.
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_2,-40 hrs.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_1,1
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_2,48
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_4,7.00
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_5,58.33
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_1,1
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_2,48
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_4,7.00
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_5,58.33
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_1,2
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_2,11
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_3,FALLA ELECTRICA.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_4,1.75
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_5,14.58
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,1,col_1,Resumen por Causa:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_1,Item
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_2,Codigo
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_3,Causa
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_4,Horas Perdidas
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_5,% Tiempo Perdido
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_1,1
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_2,48
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_3,FALTA DE TELA SANFORIZADA
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_4,14.00
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_5,12.96
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_1,2
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_2,11
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_3,FALLA ELECTRICA.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_4,1.75
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_5,14.58
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,1,col_1,Resumen Produccion del dia:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,2,col_1,Total produccion esperada:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,2,col_2,28800 mts
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,3,col_1,Total produccion Real:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,3,col_2,15302 mts
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,4,col_1,Total Tiempos perdidos:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,4,col_2,15.75 hrs.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,5,col_1,Total Produccion Perdida:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,5,col_2,28350 mts.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,6,col_1,Diferencia:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,6,col_2,14852 mts.
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,7,col_1,tiempo perdido por justificar:
+revision,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,4,7,col_2,-15.75 hrs.
+revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
+revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261202,inventario_20261202.pdf,1,1,1,col_1,Item
+revision,inventario,20261202,inventario_20261202.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261202,inventario_20261202.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261202,inventario_20261202.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261203,inventario_20261203.pdf,1,1,1,col_1,Item
+revision,inventario,20261203,inventario_20261203.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261203,inventario_20261203.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261203,inventario_20261203.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261204,inventario_20261204.pdf,1,1,1,col_1,Item
+revision,inventario,20261204,inventario_20261204.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261204,inventario_20261204.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261204,inventario_20261204.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261205,inventario_20261205.pdf,1,1,1,col_1,Item
+revision,inventario,20261205,inventario_20261205.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261205,inventario_20261205.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261205,inventario_20261205.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261206,inventario_20261206.pdf,1,1,1,col_1,Item
+revision,inventario,20261206,inventario_20261206.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261206,inventario_20261206.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261206,inventario_20261206.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261207,inventario_20261207.pdf,1,1,1,col_1,Item
+revision,inventario,20261207,inventario_20261207.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261207,inventario_20261207.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261207,inventario_20261207.pdf,1,1,1,col_4,Mts.:
+revision,inventario,20261208,inventario_20261208.pdf,1,1,1,col_1,Item
+revision,inventario,20261208,inventario_20261208.pdf,1,1,1,col_2,Referencia
+revision,inventario,20261208,inventario_20261208.pdf,1,1,1,col_3,Estilo
+revision,inventario,20261208,inventario_20261208.pdf,1,1,1,col_4,Mts.:
 sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
 sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_1,1
 sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_2,551713
@@ -423,3 +1865,617 @@ sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
 sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
 sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
 sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_1,1
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_2,551713
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_4,0115-42405
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_5,FASHION OSCURO
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_6,402006
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,2,col_7,11025
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_1,2
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_2,551721
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_3,"HUGO, BOYER"
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_4,0115-42405
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_5,FASHION OSCURO
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_6,402006
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,3,col_7,3749
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_1,3
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_2,551722
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_3,"HUGO, BOYER"
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_4,0105-43665
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_5,FARINA
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_6,302003
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,1,4,col_7,12301
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_2,Codigo
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_3,Maquina
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_1,1
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_2,148
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_4,27075
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_5,36720
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,3,col_6,73.73
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,4,col_3,Total ======>
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,4,col_4,27075
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,4,col_5,36720
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,2,4,col_6,73.73
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_1,Item
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_2,Nombres
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_3,Apellidos
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_4,Produccion Mts.
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_5,Esperado en Mts
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,2,col_6,% Efectividad
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_1,1
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_2,VICTOR
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_3,FARFAN
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_4,11025
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_5,12420
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,3,col_6,88.77
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_1,2
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_2,HUGO
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_3,BOYER
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_4,16050
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_5,12420
+sanforizado,produccion,20261201,produccion_20261201.pdf,1,3,4,col_6,129.23
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_1,1
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_2,552241
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_4,0105-43665
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_5,FARINA
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_6,302003
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,2,col_7,600
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_1,2
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_2,552242
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_4,0105-43836
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_5,BD-11 OPTIC WHITE
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_6,310726
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,3,col_7,1700
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_1,3
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_2,552243
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_3,"HUGO, BOYER"
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_4,0105-43836
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_5,BD-11 OPTIC WHITE
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_6,310726
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,4,col_7,1712
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_1,4
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_2,552244
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_3,"HUGO, BOYER"
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_4,0105-43769
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_5,OXIGENO APT
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_6,200002
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,1,5,col_7,4859
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_2,Codigo
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_3,Maquina
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_1,1
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_2,148
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_4,8871
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_5,36720
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,3,col_6,24.16
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,4,col_3,Total ======>
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,4,col_4,8871
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,4,col_5,36720
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,2,4,col_6,24.16
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_1,Item
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_2,Nombres
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_3,Apellidos
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_4,Produccion Mts.
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_5,Esperado en Mts
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,2,col_6,% Efectividad
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_1,1
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_2,VICTOR
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_3,FARFAN
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_4,2300
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_5,12420
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,3,col_6,18.52
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_1,2
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_2,HUGO
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_3,BOYER
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_4,6571
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_5,12420
+sanforizado,produccion,20261202,produccion_20261202.pdf,1,3,4,col_6,52.91
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_1,1
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_2,552647
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_4,0105-43769
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_5,OXIGENO APT
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_6,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,2,col_7,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_1,2
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_2,552944
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_3,"HUGO, BOYER"
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_4,0105-28502
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_5,OXIGENO
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_6,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,1,3,col_7,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_2,Codigo
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_3,Maquina
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_1,1
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_2,148
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_4,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_5,36720
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,3,col_6,0.00
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,4,col_3,Total ======>
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,4,col_4,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,4,col_5,36720
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,2,4,col_6,0.00
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_1,Item
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_2,Nombres
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_3,Apellidos
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_4,Produccion Mts.
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_5,Esperado en Mts
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,2,col_6,% Efectividad
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_1,1
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_2,VICTOR
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_3,FARFAN
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_4,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_5,12420
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,3,col_6,0.00
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_1,2
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_2,HUGO
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_3,BOYER
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_4,0
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_5,12420
+sanforizado,produccion,20261203,produccion_20261203.pdf,1,3,4,col_6,0.00
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_1,1
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_2,553387
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_4,0105-28502
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_5,OXIGENO
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_6,0
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,1,2,col_7,0
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_2,Codigo
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_3,Maquina
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_1,1
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_2,148
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_4,0
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_5,36720
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,3,col_6,0.00
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,4,col_3,Total ======>
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,4,col_4,0
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,4,col_5,36720
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,2,4,col_6,0.00
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_1,Item
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_2,Nombres
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_3,Apellidos
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_4,Produccion Mts.
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_5,Esperado en Mts
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,2,col_6,% Efectividad
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_1,1
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_2,VICTOR
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_3,FARFAN
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_4,0
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_5,12420
+sanforizado,produccion,20261204,produccion_20261204.pdf,1,3,3,col_6,0.00
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_1,Item
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_2,Codigo
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_3,Maquina
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_4,Produccion Mts.
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_5,Esperado en Mts
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,2,col_6,% Efectividad
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_1,1
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_2,148
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_4,0
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_5,0
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,3,col_6,0.00
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,4,col_3,Total ======>
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,4,col_4,0
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,4,col_5,0
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,1,4,col_6,0.00
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_2,Nombres
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_3,Apellidos
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261205,produccion_20261205.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_1,Item
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_2,Codigo
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_3,Maquina
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_4,Produccion Mts.
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_5,Esperado en Mts
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,2,col_6,% Efectividad
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_1,1
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_2,148
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_4,0
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_5,0
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,3,col_6,0.00
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,4,col_3,Total ======>
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,4,col_4,0
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,4,col_5,0
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,1,4,col_6,0.00
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_2,Nombres
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_3,Apellidos
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261206,produccion_20261206.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_1,Item
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_2,Codigo
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_3,Maquina
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_4,Produccion Mts.
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_5,Esperado en Mts
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,2,col_6,% Efectividad
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_1,1
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_2,148
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_4,0
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_5,0
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,3,col_6,0.00
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,4,col_3,Total ======>
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,4,col_4,0
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,4,col_5,0
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,1,4,col_6,0.00
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_2,Nombres
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_3,Apellidos
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261207,produccion_20261207.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,1,col_1,Item Codigo Nombre Operador Referencia Estilo Lote Produccion Mt
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_1,1
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_2,554237
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_3,"ALEXANDER, MEJIAS"
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_4,0105-28502
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_5,OXIGENO
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_6,200003
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,2,col_7,5280
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_1,2
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_2,554238
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_3,"ALEXANDER, MEJIAS"
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_4,0105-43836
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_5,BD-11 OPTIC WHITE
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_6,200089
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,3,col_7,6620
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_1,3
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_2,554244
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_4,0105-43836
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_5,BD-11 OPTIC WHITE
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_6,200089
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,4,col_7,3815
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_1,4
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_2,554245
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_3,"VICTOR, FARFAN"
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_4,0105-49470
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_5,ARANDANO DARK
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_6,402226
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,1,5,col_7,12605
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,1,col_1,Resumen por Maquina:
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_1,Item
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_2,Codigo
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_3,Maquina
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_4,Produccion Mts.
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_5,Esperado en Mts
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,2,col_6,% Efectividad
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,3,col_1,1
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,3,col_2,148
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,3,col_3,SANFORIZADO CIBITEX # 1
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,3,col_4,28320
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,3,col_6,0.00
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,4,col_3,Total ======>
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,4,col_4,28320
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,2,4,col_6,0.00
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,1,col_1,Resumen por Operario:
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_1,Item
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_2,Nombres
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_3,Apellidos
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_4,Produccion Mts.
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_5,Esperado en Mts
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,2,col_6,% Efectividad
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,3,col_1,1
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,3,col_2,ALEXANDER
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,3,col_3,MEJIAS
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,3,col_4,11900
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,3,col_6,0.00
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,4,col_1,2
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,4,col_2,VICTOR
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,4,col_3,FARFAN
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,4,col_4,16420
+sanforizado,produccion,20261208,produccion_20261208.pdf,1,3,4,col_6,0.00
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_1,1
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_2,47
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_4,4.32
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,1,2,col_5,36.00
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_1,Item
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_1,1
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_2,47
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_4,4.32
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,2,3,col_5,36.00
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,3,col_2,27075 mts
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,4,col_2,4.32 hrs.
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,5,col_2,7776 mts.
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,6,col_2,6051 mts.
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261201,tiempos_perdidos_20261201.pdf,1,3,7,col_2,-20.64 hrs.
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_1,1
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_2,47
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_4,10.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,2,col_5,83.33
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_1,2
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_2,39
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_3,ORDEN SUPERIOR
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_4,6.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,1,3,col_5,75.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_1,Item
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_1,1
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_2,47
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_4,10.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,3,col_5,20.83
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_1,2
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_2,39
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_3,ORDEN SUPERIOR
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_4,6.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,2,4,col_5,75.00
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,3,col_2,8871 mts
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,4,col_2,16.00 hrs.
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,5,col_2,28800 mts.
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,6,col_2,8871 mts.
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261202,tiempos_perdidos_20261202.pdf,1,3,7,col_2,-19.07 hrs.
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_1,1
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_2,39
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_3,ORDEN SUPERIOR
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_4,12.00
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,2,col_5,100.00
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_1,2
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_2,47
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_4,11.98
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,1,3,col_5,99.83
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_1,Item
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_1,1
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_2,39
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_3,ORDEN SUPERIOR
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_4,12.00
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,3,col_5,25.00
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_1,2
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_2,47
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_4,11.98
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,2,4,col_5,99.83
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,3,col_2,0 mts
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,4,col_2,23.98 hrs.
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,5,col_2,43164 mts.
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,6,col_2,14364 mts.
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261203,tiempos_perdidos_20261203.pdf,1,3,7,col_2,-16.02 hrs.
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_1,1
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_2,47
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_4,8.00
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,1,2,col_5,100.00
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_1,Item
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_1,1
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_2,47
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_3,FALTA DE TELA CRUDA
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_4,8.00
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,2,3,col_5,100.00
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,3,col_2,0 mts
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,4,col_2,8.00 hrs.
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,5,col_2,14400 mts.
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,6,col_2,-14400 mts.
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261204,tiempos_perdidos_20261204.pdf,1,3,7,col_2,-32 hrs.
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_1,Item
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,1,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,3,col_2,mts
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,4,col_2,0 hrs.
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,5,col_2,0 mts.
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,6,col_2,-28800 mts.
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261205,tiempos_perdidos_20261205.pdf,1,2,7,col_2,-40 hrs.
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_1,Item
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,1,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,3,col_2,mts
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,4,col_2,0 hrs.
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,5,col_2,0 mts.
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,6,col_2,-28800 mts.
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261206,tiempos_perdidos_20261206.pdf,1,2,7,col_2,-40 hrs.
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_1,Item
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,1,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,3,col_2,mts
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,4,col_2,0 hrs.
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,5,col_2,0 mts.
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,6,col_2,-28800 mts.
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261207,tiempos_perdidos_20261207.pdf,1,2,7,col_2,-40 hrs.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,1,col_1,Item Codigo Causa Horas % Tiempo Perdido
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_1,1
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_2,22
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_3,ARRANQUE DE MAQUINA
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_4,1.50
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,2,col_5,12.50
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,3,col_1,2
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,3,col_2,15
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,3,col_3,FALLA POR INSTRUMENTACION.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,3,col_4,1.00
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,1,3,col_5,8.33
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,1,col_1,Resumen por Causa:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_1,Item
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_2,Codigo
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_3,Causa
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_4,Horas Perdidas
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,2,col_5,% Tiempo Perdido
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_1,1
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_2,22
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_3,ARRANQUE DE MAQUINA
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_4,1.50
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,3,col_5,12.50
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,4,col_1,2
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,4,col_2,15
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,4,col_3,FALLA POR INSTRUMENTACION.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,4,col_4,1.00
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,2,4,col_5,8.33
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,1,col_1,Resumen Produccion del dia:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_1,Total produccion esperada:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,2,col_2,28800 mts
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_1,Total produccion Real:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,3,col_2,28320 mts
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_1,Total Tiempos perdidos:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,4,col_2,2.50 hrs.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,5,col_1,Total Produccion Perdida:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,5,col_2,4500 mts.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,6,col_1,Diferencia:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,6,col_2,4020 mts.
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,7,col_1,tiempo perdido por justificar:
+sanforizado,tiempos_perdidos,20261208,tiempos_perdidos_20261208.pdf,1,3,7,col_2,-21.77 hrs.
+sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261201,inventario_20261201.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261202,inventario_20261202.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261202,inventario_20261202.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261202,inventario_20261202.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261202,inventario_20261202.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261203,inventario_20261203.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261203,inventario_20261203.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261203,inventario_20261203.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261203,inventario_20261203.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261204,inventario_20261204.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261204,inventario_20261204.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261204,inventario_20261204.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261204,inventario_20261204.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261205,inventario_20261205.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261205,inventario_20261205.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261205,inventario_20261205.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261205,inventario_20261205.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261206,inventario_20261206.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261206,inventario_20261206.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261206,inventario_20261206.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261206,inventario_20261206.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261207,inventario_20261207.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261207,inventario_20261207.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261207,inventario_20261207.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261207,inventario_20261207.pdf,1,1,1,col_4,Mts.:
+sanforizado,inventario,20261208,inventario_20261208.pdf,1,1,1,col_1,Item
+sanforizado,inventario,20261208,inventario_20261208.pdf,1,1,1,col_2,Referencia
+sanforizado,inventario,20261208,inventario_20261208.pdf,1,1,1,col_3,Estilo
+sanforizado,inventario,20261208,inventario_20261208.pdf,1,1,1,col_4,Mts.:

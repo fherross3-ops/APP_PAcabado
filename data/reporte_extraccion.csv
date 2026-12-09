@@ -1,4 +1,28 @@
 ﻿fecha,archivo,ruta_completa,calidad_archivo,referencias,error
 20261201,produccion_20261201.pdf,corte_completo_20261201_20261201\pdfs_produccion\produccion_20261201.pdf,ok,5,
+20261201,produccion_20261201.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261201.pdf,ok,5,
+20261202,produccion_20261202.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261202.pdf,ok,2,
+20261203,produccion_20261203.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261203.pdf,ok,3,
+20261204,produccion_20261204.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261204.pdf,ok,2,
+20261205,produccion_20261205.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261205.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261206,produccion_20261206.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261206.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261207,produccion_20261207.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261207.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261208,produccion_20261208.pdf,corte_completo_20261201_20261208\pdfs_produccion\produccion_20261208.pdf,ok,2,
 20261201,produccion_20261201.pdf,revision_completo_20261201_20261201\pdfs_produccion\produccion_20261201.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261201,produccion_20261201.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261201.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261202,produccion_20261202.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261202.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261203,produccion_20261203.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261203.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261204,produccion_20261204.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261204.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261205,produccion_20261205.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261205.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261206,produccion_20261206.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261206.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261207,produccion_20261207.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261207.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261208,produccion_20261208.pdf,revision_completo_20261201_20261208\pdfs_produccion\produccion_20261208.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
 20261201,produccion_20261201.pdf,sanforizado_completo_20261201_20261201\pdfs_produccion\produccion_20261201.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261201,produccion_20261201.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261201.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261202,produccion_20261202.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261202.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261203,produccion_20261203.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261203.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261204,produccion_20261204.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261204.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261205,produccion_20261205.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261205.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261206,produccion_20261206.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261206.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261207,produccion_20261207.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261207.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
+20261208,produccion_20261208.pdf,sanforizado_completo_20261201_20261208\pdfs_produccion\produccion_20261208.pdf,ok,0,No se encontraron referencias con el patrón XXX-XXXXX
