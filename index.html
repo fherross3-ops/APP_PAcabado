@@ -337,16 +337,34 @@ function deriveTurno(horaInicio) {
 function topN(obj, n) { return Object.entries(obj).sort((a,b)=>b[1].made-a[1].made).slice(0,n); }
 function inputToYYYYMMDD(s) { return s ? s.replace(/-/g, '') : ''; }
 function yyyymmddToInput(s) { return s ? `${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}` : ''; }
+
+  
+// Normaliza cualquier fecha a YYYYMMDD
+function normDate(s) {
+  if (s == null) return '';
+  const stripped = String(s).replace(/[^0-9]/g, '').trim();
+  return stripped.length === 8 ? stripped : '';
+}
+function getRowDate(r) {
+  // Intenta en orden: fecha, fecha_filtro, Inicio, Inicio_fecha
+  return normDate(r.fecha) || normDate(r.fecha_filtro) || normDate(r.Inicio) || normDate(r['Fecha']) || '';
+}
 function filtrarPorFecha(rows, desde, hasta) {
   if (!desde && !hasta) return rows;
+  const d = normDate(desde);
+  const h = normDate(hasta);
   return rows.filter(r => {
-    const f = r.fecha || r.fecha_filtro || '';
-    if (desde && f < desde) return false;
-    if (hasta && f > hasta) return false;
+    const f = getRowDate(r);
+    if (!f) return false;
+    if (d && f < d) return false;
+    if (h && f > h) return false;
     return true;
   });
 }
-function getAllLotes() {
+
+  
+  
+  function getAllLotes() {
   const lotes = new Set();
   for (const p of ['corte','revision','sanforizado']) {
     for (const r of state.raw[p] || []) {
@@ -885,7 +903,19 @@ function renderGlobal(app){
         </div>
       </div>
 
-      ${sinDatosMes ? `<div class="warn-card">⚠️ No hay datos cargados para <b>${mesLabel}</b>. Usa las pestañas de período para revisar otro rango.</div>` : ''}
+    ${sinDatosMes ? `<div class="warn-card">
+    ⚠️ No hay datos cargados para <b>${mesLabel}</b>.
+    ${state.periodMode === 'today' ? `
+      <br><br>
+      <b>¿Por qué?</b> Los CSVs de producción no contienen filas con fecha de hoy (${shortDate(getTodayYYYYMMDD())}). El último día con datos es <b>${(() => { const d = getAllDatesWithData(); return d.length ? shortDate(d[0]) : '—'; })()}</b>.
+      <br><br>
+      <button class="btn-secondary" id="btn-goto-latest" style="margin-right:8px">Ver el último día disponible</button>
+      <button class="btn-secondary" id="btn-goto-history">Ver histórico completo</button>
+    ` : ' Usa las pestañas de período para revisar otro rango.'}
+  </div>` : ''}
+      
+      
+      
       ${alertStock ? `<div class="warn-card">⚠️ Stock entre etapas supera el umbral configurado (${fmtNum(umbral)} m). Revisar flujo de producción.</div>` : ''}
 
       <div class="kpi-grid">
@@ -1007,6 +1037,93 @@ function renderGlobal(app){
     }
   });
 
+  const btnLatest = document.getElementById('btn-goto-latest');
+  if (btnLatest) {
+    btnLatest.addEventListener('click', () => {
+      const d = getAllDatesWithData();
+      if (d.length > 0) {
+        state.periodMode = 'history';
+        state.historyDate = d[0];
+        document.querySelectorAll('.period-tab').forEach(t => {
+          t.classList.toggle('active', t.dataset.period === 'history');
+        });
+        // Re-render controls del histórico
+        const controlsEl = document.getElementById('period-controls');
+        if (controlsEl) {
+          const allDates = getAllDatesWithData();
+          const groups = groupDatesByMonth(allDates);
+          const optgroups = Object.keys(groups).sort().reverse().map(mk => {
+            const lbl = monthKeyToLabel(mk);
+            const opts = groups[mk].map(dd =>
+              `<option value="${dd}" ${state.historyDate === dd ? 'selected' : ''}>${shortDate(dd)}</option>`
+            ).join('');
+            return `<optgroup label="${lbl}">${opts}</optgroup>`;
+          }).join('');
+          controlsEl.innerHTML = `
+            <label for="f-history-date" style="color:var(--muted);font-size:12px">Fecha</label>
+            <select id="f-history-date" style="min-width:200px">
+              <option value="" ${state.historyDate === '' ? 'selected' : ''}>— Todo el histórico —</option>
+              ${optgroups}
+            </select>
+            <span class="muted" style="font-size:11px">${allDates.length} día(s) con datos</span>
+            <button id="f-export">⬇️ Respaldar CSV</button>
+          `;
+          document.getElementById('f-history-date').addEventListener('change', (e) => {
+            state.historyDate = e.target.value;
+            applyFilterAndRender();
+          });
+          document.getElementById('f-export').addEventListener('click', () => {
+            exportBackupCSV();
+          });
+        }
+        applyFilterAndRender();
+      }
+    });
+  }
+  const btnHistory = document.getElementById('btn-goto-history');
+  if (btnHistory) {
+    btnHistory.addEventListener('click', () => {
+      state.periodMode = 'history';
+      state.historyDate = '';
+      document.querySelectorAll('.period-tab').forEach(t => {
+        t.classList.toggle('active', t.dataset.period === 'history');
+      });
+      // Re-render controls del histórico
+      const controlsEl = document.getElementById('period-controls');
+      if (controlsEl) {
+        const allDates = getAllDatesWithData();
+        const groups = groupDatesByMonth(allDates);
+        const optgroups = Object.keys(groups).sort().reverse().map(mk => {
+          const lbl = monthKeyToLabel(mk);
+          const opts = groups[mk].map(dd =>
+            `<option value="${dd}" ${state.historyDate === dd ? 'selected' : ''}>${shortDate(dd)}</option>`
+          ).join('');
+          return `<optgroup label="${lbl}">${opts}</optgroup>`;
+        }).join('');
+        controlsEl.innerHTML = `
+          <label for="f-history-date" style="color:var(--muted);font-size:12px">Fecha</label>
+          <select id="f-history-date" style="min-width:200px">
+            <option value="" ${state.historyDate === '' ? 'selected' : ''}>— Todo el histórico —</option>
+            ${optgroups}
+          </select>
+          <span class="muted" style="font-size:11px">${allDates.length} día(s) con datos</span>
+          <button id="f-export">⬇️ Respaldar CSV</button>
+        `;
+        document.getElementById('f-history-date').addEventListener('change', (e) => {
+          state.historyDate = e.target.value;
+          applyFilterAndRender();
+        });
+        document.getElementById('f-export').addEventListener('click', () => {
+          exportBackupCSV();
+        });
+      }
+      applyFilterAndRender();
+    });
+  }
+
+
+
+  
   setTimeout(() => {
     state.charts.cumpl = new Chart(document.getElementById('ch-cumpl'), {
       type: 'bar',
@@ -1054,6 +1171,12 @@ function renderProcess(app, proceso){
     case 'calidad': renderCalidad(content, proceso); break;
     default: renderResumen(content, proceso);
   }
+  
+  
+  
+  
+  
+  
   app.querySelectorAll('.subnav-btn').forEach(btn => {
     btn.addEventListener('click', () => { state.subview[proceso] = btn.dataset.subview; render(); });
   });
@@ -2015,8 +2138,21 @@ function applyFilterAndRender() {
 
   if (state.periodMode === 'today') {
     const today = getTodayYYYYMMDD();
-    desde = hasta = today;
-    label = `Hoy · ${shortDate(today)}`;
+    const allDates = getAllDatesWithData();
+    const hasToday = allDates.includes(today);
+    if (hasToday) {
+      desde = hasta = today;
+      label = `Hoy · ${shortDate(today)}`;
+    } else {
+      const latest = allDates[0] || '';
+      if (latest) {
+        desde = hasta = latest;
+        label = `Hoy sin datos → último día disponible · ${shortDate(latest)}`;
+      } else {
+        desde = hasta = today;
+        label = `Hoy · ${shortDate(today)} (sin datos en CSVs)`;
+      }
+    }
     monthForObjective = getCurrentMonthKey();
   }
   else if (state.periodMode === 'month') {
