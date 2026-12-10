@@ -2359,16 +2359,6 @@ document.getElementById('main-nav').addEventListener('click', e => {
   if (btn) setView(btn.dataset.view);
 });
 
-(async function boot() {
-  try {
-    await loadAllData();
-    setupFilterBar();
-    setView('global');
-  } catch (err) {
-    console.error('Boot error:', err);
-  }
-
-// ══════════════════════════════════════════════════════════
 // FUNCIONES DE EXPORTACIÓN DE COMENTARIOS
 // ══════════════════════════════════════════════════════════
 
@@ -2445,6 +2435,16 @@ function exportarComentariosXLSX(filas, nombre) {
     XLSX.writeFile(wb, nombre);
 }
 
+(async function boot() {
+  try {
+    await loadAllData();
+    setupFilterBar();
+    setView('global');
+  } catch (err) {
+    console.error('Boot error:', err);
+  }
+
+// ══════════════════════════════════════════════════════════
 })();
 </script>
 </body>
