@@ -39,5 +39,7 @@
   "calidad_por_turno": "calidad_por_turno.csv",
   "reporte_extraccion": "reporte_extraccion.csv",
   "todas_texto_lineas": "todas_texto_lineas.csv",
-  "todas_tablas_celdas": "todas_tablas_celdas.csv"
+  "todas_tablas_celdas": "todas_tablas_celdas.csv",
+  "comentarios": "comentarios.csv",
+  "config": "config.csv"
 }

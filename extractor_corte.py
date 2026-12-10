@@ -23,7 +23,7 @@ if not USUARIO or not PASSWORD:
     raise ValueError("❌ Faltan credenciales. Revisa tu archivo .env")
 
 FECHA_INICIO = "20261201"
-FECHA_FIN = "20261201"
+FECHA_FIN = "20261208"
 BASE_URL = "http://172.30.1.13/SISGO/produccion"
 PRODUCCION_URL = f"{BASE_URL}/corte.php"
 

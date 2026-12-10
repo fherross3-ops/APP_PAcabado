@@ -70,22 +70,47 @@ def copiar_a_data(origen, destino_dir):
     except Exception as e:
         print(f"  ❌ Error copiando: {e}")
         return False
-
 def cargar_manifest(manifest_path):
+    """Carga el manifest.json existente y garantiza las claves maestras
+    que gestiona la app (comentarios, config) para que NUNCA se pierdan."""
+    
+    # Claves gestionadas por la app, no por el pipeline.
+    # Si faltan en el manifest, se restauran con su valor por defecto.
+    CLAVES_MAESTRAS = {
+        "comentarios": "comentarios.csv",
+        "config": "config.csv",
+    }
+    
+    manifest = None
     if os.path.exists(manifest_path):
         try:
             with open(manifest_path, 'r', encoding='utf-8') as f:
-                return json.load(f)
+                manifest = json.load(f)
         except Exception as e:
             print(f"  ⚠️ No se pudo leer manifest.json: {e}")
-    return {
-        "corte": [], "revision": [], "sanforizado": [], "revision2": [],
-        "calidad_por_referencia": "calidad_por_referencia.csv",
-        "calidad_por_turno": "calidad_por_turno.csv",
-        "reporte_extraccion": "reporte_extraccion.csv",
-        "todas_texto_lineas": "todas_texto_lineas.csv",
-        "todas_tablas_celdas": "todas_tablas_celdas.csv"
-    }
+    
+    if manifest is None:
+        manifest = {
+            "corte": [],
+            "revision": [],
+            "sanforizado": [],
+            "revision2": [],
+            "calidad_por_referencia": "calidad_por_referencia.csv",
+            "calidad_por_turno": "calidad_por_turno.csv",
+            "reporte_extraccion": "reporte_extraccion.csv",
+            "todas_texto_lineas": "todas_texto_lineas.csv",
+            "todas_tablas_celdas": "todas_tablas_celdas.csv",
+        }
+    
+    # Garantizar que las claves maestras SIEMPRE existan
+    for clave, valor_default in CLAVES_MAESTRAS.items():
+        if clave not in manifest or not manifest[clave]:
+            manifest[clave] = valor_default
+            print(f"  📝 Manifest: '{clave}' restaurado a '{valor_default}'")
+        else:
+            print(f"  ✓ Manifest: '{clave}' ya existe (preservado)")
+    
+    return manifest
 
 def actualizar_manifest_array(manifest, categoria, nuevo_csv):
     if categoria not in manifest:
@@ -107,25 +132,53 @@ def guardar_manifest(manifest_path, manifest):
     print("  ✅ manifest.json guardado")
 
 def hacer_git_push(mensaje):
+    """Ejecuta git pull, add, commit y push de forma SEGURA (sin --force)."""
     print("\n📤 Subiendo cambios a GitHub (modo seguro)...")
+
+    # ── PASO 1: traer cambios remotos ANTES de nada ──
+    # Preserva los cambios hechos desde GitHub web (index.html, config, etc.)
     try:
-        status = subprocess.run(['git', 'status', '--porcelain'], capture_output=True, text=True, check=True)
+        subprocess.run(
+            ['git', 'pull', 'origin', 'main', '--no-rebase', '--no-edit'],
+            check=True,
+            capture_output=True,
+            text=True
+        )
+        print("  ✅ git pull completado (local sincronizado con GitHub)")
+    except subprocess.CalledProcessError as e:
+        print("  ⚠️ git pull falló. Abortando para no crear conflictos.")
+        if hasattr(e, 'stderr') and e.stderr:
+            print(f"     {e.stderr}")
+        return
+
+    # ── PASO 2: verificar si hay cambios para commitear ──
+    try:
+        status = subprocess.run(
+            ['git', 'status', '--porcelain'],
+            capture_output=True, text=True, check=True
+        )
         if not status.stdout.strip():
             print("  ℹ️  No hay cambios para subir")
             return
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"  ⚠️ No se pudo verificar estado de Git: {e}")
+        return
+
+    # ── PASO 3: add (solo data/), commit y push ──
     try:
-        subprocess.run(['git', 'add', '.'], check=True)
-        print("  ✅ git add completado")
+        subprocess.run(['git', 'add', 'data/'], check=True)
+        print("  ✅ git add data/ completado")
+
         subprocess.run(['git', 'commit', '-m', mensaje], check=True)
         print("  ✅ git commit completado")
+
         subprocess.run(['git', 'push', 'origin', 'main'], check=True)
         print("  ✅ git push completado (sin --force)")
     except subprocess.CalledProcessError as e:
-        print(f"  ⚠️ Git: {e}")
+        print(f"  ❌ Git falló: {e}")
+        print("     Revisa con: git status")
     except Exception as e:
-        print(f"  ❌ Error en Git: {e}")
+        print(f"  ❌ Error inesperado en Git: {e}")
 
 def main():
     data_dir = 'data'
