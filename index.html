@@ -2153,6 +2153,7 @@ function renderComentarios(app) {
     } catch(err) {
       msg.innerHTML = `<div class="error-card"><strong>Error:</strong> ${escapeHtml(err.message)}</div>`;
     }
+  });
 
   // ⬇️ EXPORTACIÓN DE COMENTARIOS ⬇️
   const exportBtn = document.getElementById('com-export-btn');
