@@ -6,6 +6,8 @@
 <title>SISGO · Dashboard Producción</title>
 <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <style>
 :root{--bg:#0b1220;--panel:#111a2b;--panel-2:#1a2438;--border:#243049;--text:#e2e8f0;--muted:#8b9bb4;--accent:#38bdf8;--corte:#38bdf8;--revision:#a78bfa;--sanforizado:#34d399;--radius:12px;--success:#4ade80;--warning:#facc15;--danger:#f87171}
 *{box-sizing:border-box}html,body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}body{display:flex;flex-direction:column}
@@ -145,6 +147,43 @@ details.diag pre{background:rgba(0,0,0,.3);padding:8px;border-radius:4px;overflo
 </style>
 </head>
 <body>
+      <!-- MODAL DE EXPORTACIÓN -->
+      <div id="export-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:1000;align-items:center;justify-content:center;padding:20px">
+        <div style="background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:24px;max-width:500px;width:100%">
+          <h3 style="margin:0 0 8px">📥 Exportar comentarios</h3>
+          <p class="muted" style="margin:0 0 16px">
+            Se exportarán <b id="export-count">0</b> comentario(s)<span id="export-scope"> (todos)</span>.
+          </p>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:20px">
+            <label style="display:flex;align-items:center;gap:10px;padding:12px;background:var(--panel-2);border-radius:8px;cursor:pointer;border:1px solid var(--border)">
+              <input type="radio" name="export-format" value="csv" checked>
+              <div>
+                <div style="font-weight:600">📄 CSV</div>
+                <div class="muted" style="font-size:11px">Compatible con Excel, Google Sheets, análisis de datos</div>
+              </div>
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;padding:12px;background:var(--panel-2);border-radius:8px;cursor:pointer;border:1px solid var(--border)">
+              <input type="radio" name="export-format" value="json">
+              <div>
+                <div style="font-weight:600">🔗 JSON</div>
+                <div class="muted" style="font-size:11px">Ideal para APIs, análisis programático, integraciones</div>
+              </div>
+            </label>
+            <label style="display:flex;align-items:center;gap:10px;padding:12px;background:var(--panel-2);border-radius:8px;cursor:pointer;border:1px solid var(--border)">
+              <input type="radio" name="export-format" value="xlsx">
+              <div>
+                <div style="font-weight:600">📊 Excel (XLSX)</div>
+                <div class="muted" style="font-size:11px">Listo para abrir en Microsoft Excel con formato</div>
+              </div>
+            </label>
+          </div>
+          <div style="display:flex;gap:8px;justify-content:flex-end">
+            <button class="btn-secondary" id="export-cancel">Cancelar</button>
+            <button class="btn-primary" id="export-confirm">Exportar</button>
+          </div>
+        </div>
+      </div>
+
 <header class="app-header">
   <div class="brand">
     <h1>Jeantex <span>SISGO</span></h1>
@@ -1886,6 +1925,7 @@ function renderComentarios(app) {
             <input type="checkbox" id="com-solo-mes" ${mostrarSoloMes ? 'checked' : ''}>
             Solo ${state.periodLabel || monthKeyToLabel(state.viewMonth)}
           </label>
+          <button class="btn-secondary" id="com-export-btn" title="Exportar comentarios a CSV, JSON o Excel">📥 Exportar</button>
           <button class="btn-primary" id="com-new-btn">+ Nuevo comentario</button>
         </div>
       </div>
@@ -2017,6 +2057,7 @@ function renderComentarios(app) {
           }).join('')
         }
       </div>
+
     </section>`;
 
   document.getElementById('com-new-btn').addEventListener('click', () => {
@@ -2114,6 +2155,52 @@ function renderComentarios(app) {
     }
   });
 }
+
+  // ⬇️ EXPORTACIÓN DE COMENTARIOS ⬇️
+  const exportBtn = document.getElementById('com-export-btn');
+  const exportModal = document.getElementById('export-modal');
+  const exportCancel = document.getElementById('export-cancel');
+  const exportConfirm = document.getElementById('export-confirm');
+  
+  if (exportBtn) {
+    exportBtn.addEventListener('click', () => {
+      if (filtered.length === 0) {
+        alert('No hay comentarios para exportar.');
+        return;
+      }
+      document.getElementById('export-count').textContent = filtered.length;
+      document.getElementById('export-scope').textContent = mostrarSoloMes 
+        ? ` (mes ${state.periodLabel || monthKeyToLabel(state.viewMonth)})` 
+        : ' (todos)';
+      exportModal.style.display = 'flex';
+    });
+    
+    exportCancel.addEventListener('click', () => {
+      exportModal.style.display = 'none';
+    });
+    
+    exportModal.addEventListener('click', (e) => {
+      if (e.target === exportModal) exportModal.style.display = 'none';
+    });
+    
+    exportConfirm.addEventListener('click', () => {
+      const format = document.querySelector('input[name="export-format"]:checked').value;
+      exportModal.style.display = 'none';
+      
+      const fecha = new Date().toISOString().slice(0, 10);
+      const sufijo = state.soloMesComentarios ? `_${state.viewMonth}` : '_todo';
+      
+      if (format === 'csv') {
+        exportarComentariosCSV(filtered, `comentarios${sufijo}_${fecha}.csv`);
+      } else if (format === 'json') {
+        exportarComentariosJSON(filtered, `comentarios${sufijo}_${fecha}.json`);
+      } else if (format === 'xlsx') {
+        exportarComentariosXLSX(filtered, `comentarios${sufijo}_${fecha}.xlsx`);
+      }
+    });
+  }
+  // ⬆️ FIN EXPORTACIÓN ⬆️
+
 
 function render(){
   Object.values(state.charts).forEach(c => c.destroy());
@@ -2280,6 +2367,84 @@ document.getElementById('main-nav').addEventListener('click', e => {
   } catch (err) {
     console.error('Boot error:', err);
   }
+
+// ══════════════════════════════════════════════════════════
+// FUNCIONES DE EXPORTACIÓN DE COMENTARIOS
+// ══════════════════════════════════════════════════════════
+
+function escaparCSV(valor) {
+    const s = String(valor == null ? '' : valor);
+    return (s.includes(',') || s.includes('"') || s.includes('\n'))
+        ? '"' + s.replace(/"/g, '""') + '"'
+        : s;
+}
+
+function descargarArchivo(contenido, nombre, tipo) {
+    const blob = new Blob([contenido], { type: tipo });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = nombre;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const COLUMNAS_EXPORT = [
+    'id', 'fecha', 'proceso', 'categoria', 'titulo', 'descripcion',
+    'lote', 'responsable', 'estado', 'prioridad', 'creado_por', 'creado_en',
+    'elemento', 'fecha_intervencion', 'actividad_basica',
+    'tiempo_inicio', 'tiempo_final', 'editado_en'
+];
+
+function exportarComentariosCSV(filas, nombre) {
+    const lineas = [COLUMNAS_EXPORT.join(',')];
+    for (const c of filas) {
+        const fila = COLUMNAS_EXPORT.map(col => escaparCSV(c[col] || ''));
+        lineas.push(fila.join(','));
+    }
+    const csv = '\uFEFF' + lineas.join('\n') + '\n';
+    descargarArchivo(csv, nombre, 'text/csv;charset=utf-8');
+}
+
+function exportarComentariosJSON(filas, nombre) {
+    const datos = filas.map(c => {
+        const obj = {};
+        for (const col of COLUMNAS_EXPORT) obj[col] = c[col] || '';
+        return obj;
+    });
+    const json = JSON.stringify(datos, null, 2);
+    descargarArchivo(json, nombre, 'application/json');
+}
+
+function exportarComentariosXLSX(filas, nombre) {
+    if (typeof XLSX === 'undefined') {
+        const script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
+        script.onload = () => exportarComentariosXLSX(filas, nombre);
+        document.head.appendChild(script);
+        return;
+    }
+    
+    const datos = [COLUMNAS_EXPORT];
+    for (const c of filas) {
+        datos.push(COLUMNAS_EXPORT.map(col => c[col] || ''));
+    }
+    
+    const ws = XLSX.utils.aoa_to_sheet(datos);
+    ws['!cols'] = [
+        { wch: 8 }, { wch: 12 }, { wch: 12 }, { wch: 14 }, { wch: 25 },
+        { wch: 40 }, { wch: 10 }, { wch: 15 }, { wch: 10 }, { wch: 10 },
+        { wch: 12 }, { wch: 18 }, { wch: 18 }, { wch: 18 }, { wch: 15 },
+        { wch: 12 }, { wch: 12 }, { wch: 18 }
+    ];
+    
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, 'Comentarios');
+    XLSX.writeFile(wb, nombre);
+}
+
 })();
 </script>
 </body>
